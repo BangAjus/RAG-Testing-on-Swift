@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		97A741562FF57C110091B987 /* Embeddings in Frameworks */ = {isa = PBXBuildFile; productRef = 97A741552FF57C110091B987 /* Embeddings */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		97A7413B2FF56DCF0091B987 /* rag-testing.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "rag-testing.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				97A741562FF57C110091B987 /* Embeddings in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = "rag-testing";
 			packageProductDependencies = (
+				97A741552FF57C110091B987 /* Embeddings */,
 			);
 			productName = "rag-testing";
 			productReference = 97A7413B2FF56DCF0091B987 /* rag-testing.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 97A741322FF56DCF0091B987;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				97A741542FF57C110091B987 /* XCRemoteSwiftPackageReference "swift-embeddings" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 97A7413C2FF56DCF0091B987 /* Products */;
 			projectDirPath = "";
@@ -332,6 +341,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		97A741542FF57C110091B987 /* XCRemoteSwiftPackageReference "swift-embeddings" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/jkrukowski/swift-embeddings";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		97A741552FF57C110091B987 /* Embeddings */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 97A741542FF57C110091B987 /* XCRemoteSwiftPackageReference "swift-embeddings" */;
+			productName = Embeddings;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 97A741332FF56DCF0091B987 /* Project object */;
 }
